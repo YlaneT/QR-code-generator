@@ -23,7 +23,7 @@
 
 
 module io.nayuki.qrcodegen {
-	
+	requires java.desktop;
 	exports io.nayuki.qrcodegen;
-	
+
 }
